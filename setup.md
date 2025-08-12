@@ -48,7 +48,7 @@ mysql -u root -p student_management < triggers.sql
 
 ## 4. Project Configuration
 
-### Step 1 – Place Files in Web Server Directory
+### Step 1 – Place student_management File in Web Server Directory
 
 - Apache → `/var/www/html/`
 - XAMPP → `htdocs/`
@@ -72,9 +72,9 @@ define('DB_DATABASE', 'student_management');
    http://localhost/student_management
    ```
 3. Login with test credentials:
+   - **Professor:** `2290000101 / 1234`
    - **Admin:** `2290000201 / 1234`
    - **Student:** `2290000301 / 1234`
-   - **Professor:** `2290000101 / 1234`
 
 ## 6. Testing the System
 
